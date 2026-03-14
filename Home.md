@@ -124,3 +124,4 @@ When you perform a **4-click** action on the Arduino button, the system streams 
 
 ---
 <img width="1230" height="1025" alt="image" src="https://github.com/user-attachments/assets/acbbf316-9eff-4ea1-99d3-a038327fd626" />
+<img width="1184" height="969" alt="image" src="https://github.com/user-attachments/assets/380fa8cf-c2ea-44a0-8db7-ecf4eb7d5538" />
